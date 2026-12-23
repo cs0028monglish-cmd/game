@@ -1,0 +1,6 @@
+{
+  "name": "Snakes and Ladder",
+  "description": "Interactive classroom Snakes and Ladder learning game with custom questions, trophies, 3D dice, CPU and local multiplayer modes, and synthesized Web Audio effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
